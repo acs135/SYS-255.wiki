@@ -27,7 +27,7 @@ Permissions are represented by characters. For example, when you run the `ls -l`
 Permissions can be represented using a three-digit octal number, each permission type has a value:
 - Read (r) = 4
 - Write (w) = 2
-- Execute (x) = 1
+- Execute (x) = 1  
 To calculate permissions, you add these values together for each category (user, group, others). For example, `rw-r--r--` becomes:
 - Owner (`rw-`): 4 (read) + 2 (write) = 6
 - Group (`r--`): 4 (read) = 4
